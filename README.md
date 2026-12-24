@@ -1,97 +1,45 @@
-<div align="center">
+# Naman Namdeo
 
-<!-- GEN Z STYLE NAME -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:58A6FF&height=120&section=header" />
+**Full-stack & Android Developer | Building practical SaaS and AI-powered software**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=42&duration=1&pause=99999&color=FFFFFF&center=true&vCenter=true&width=700&lines=NAMAN+NAMDEO" />
+[LinkedIn](https://www.linkedin.com/in/namannamdeo) · [Portfolio](https://www.clepsydratechnologies.com/portfolio) · [Email](mailto:namannamdev1@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=AI+Systems+Engineer+%2F%2F+Multi-Agent+Architect;Full+Stack+%2B+Android+Developer+%2F%2F+Builder;Clepsydra+Workspace+OS+%2F%2F+In+Production" />
+I'm a developer based in Indore, India, interested in reliable web applications, backend engineering, Android development and practical AI integrations. I completed a B.Tech in Artificial Intelligence & Data Science (2025) and am pursuing an M.Tech in Information Architecture at DAVV, expected February 2027.
 
-<br/>
+I am open to full-time early-career software engineering opportunities and project collaborations.
 
-[![Email](https://img.shields.io/badge/-namannamdev1%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=0d1117)](mailto:namannamdev1@gmail.com)
-&nbsp;
-![Views](https://komarev.com/ghpvc/?username=namdevnaman&style=flat-square&color=58A6FF&label=VIEWS&labelColor=0d1117)
+## Selected work
 
-</div>
+| Project | What it demonstrates |
+| --- | --- |
+| [ParikshaHub](https://github.com/namdevnaman/ParikshaHub) | TypeScript examination portal prototype with candidate workflows, administrative tools, distributed services, tests and Docker deployment. |
+| [Worm](https://github.com/namdevnaman/worm) | Open-source desktop cleanup utility for macOS and Windows. |
+| [Sweety](https://github.com/namdevnaman/Sweety-Blood-Glucose-Tracker) | Blood glucose tracking application using React, Express, TypeScript and PostgreSQL. |
+| [EMI Calculator](https://github.com/namdevnaman/EMI-calculator) | Responsive Indian-rupee loan EMI calculator built with React and TypeScript. |
+| [AI Workshop](https://github.com/namdevnaman/AI-Workshop) | Public materials for hands-on AI learning. |
 
----
+## Products & experience
 
-## `whoami`
+- **[Dabbik](https://dabbik.com/):** mess and tiffin management, including meal plans, attendance and subscription workflows.
+- **[ORVOPS](https://orvops.com/explore):** business operations software, including hospital and hospitality management.
+- **CareerOS:** a personal project exploring AI-assisted job tracking and résumé matching.
+- **Android:** internship and independent projects using Java, Kotlin, Firebase and REST APIs.
 
-```ts
-const naman = {
-  role     : "Systems Engineer × AI Architect × Builder",
-  focus    : ["Multi-Agent Systems", "Full Stack", "Android", "CRM Automation"],
-  flagship : "Clepsydra Workspace OS — modular productivity OS for builders",
-  mantra   : "Systems over shortcuts. Architecture over improvisation.",
-}
-```
+My commercial and internship projects are represented through public product pages; their proprietary code remains private.
 
----
+## Technical toolkit
 
-## Core Expertise
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend | Node.js, NestJS, Express, REST APIs |
+| Mobile | Android, Java, Kotlin, Flutter |
+| Data | PostgreSQL, Supabase, Prisma, MongoDB, SQL |
+| Engineering | Git, GitHub Actions, Docker, Linux, AWS, Vercel |
+| AI | Python, LLM APIs, AI-assisted application workflows |
 
-```
-AI Systems & Multi-Agent Architecture     ████████████████████  Production
-Full Stack Engineering                    ███████████████████░  Deep
-Android Application Development           ████████████████░░░░  Solid
-API Design & Backend Orchestration        ██████████████████░░  Advanced
-System Design & Scalable Architecture     ████████████████████  Strong
-Developer Tooling & Automation            ████████████████░░░░  Active
-```
-
----
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,tailwind,nodejs,supabase,postgres,docker,androidstudio,git,vscode,linux" />
-
-</div>
+I care about clear interfaces, access controls, database reliability, useful test coverage and software that is straightforward to maintain.
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=namdevnaman&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namdevnaman&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" width="49%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=namdevnaman&hide_border=true&theme=tokyonight" width="70%" />
-
-</div>
-
----
-
-## Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=namdevnaman&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</div>
-
----
-
-## Contribution Snake
-
-Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/namdevnaman/namdevnaman/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/namdevnaman/namdevnaman/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/namdevnaman/namdevnaman/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF,1a1a2e,0d1117&height=100&section=footer" width="100%" />
-</div>
-
----
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/namannamdeo) or [namannamdev1@gmail.com](mailto:namannamdev1@gmail.com).
